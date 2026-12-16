@@ -23,27 +23,68 @@ A graphical user interface will be added using Python Turtle.
 
 Clone the repository:
 
-    git clone git@github.com:AnnaKarutina/geometry-game.git
+```bash
+git clone git@github.com:AnnaKarutina/geometry-game.git
+```
 
 Open the project directory:
 
-    cd geometry-game
+```bash
+cd geometry-game
+```
 
 Create a virtual environment:
 
-    python3 -m venv .venv
+```bash
+python3 -m venv .venv
+```
 
 Activate the virtual environment:
 
-    source .venv/bin/activate
+```bash
+source .venv/bin/activate
+```
 
 Install dependencies:
 
-    python -m pip install -r requirements.txt
+```bash
+python -m pip install -r requirements.txt
+```
 
 ## Run the application
 
-    python main.py
+```bash
+python main.py
+```
+
+## Running tests
+
+The project uses the Python `unittest` framework for automated testing.
+
+Run all tests from the project root directory:
+
+```bash
+python -m unittest discover -v
+```
+
+Test results:
+
+- `OK` - all tests passed.
+- `FAIL` - the actual result does not match the expected result.
+- `ERROR` - an error occurred during test execution.
+
+## Continuous Integration (CI)
+
+The project uses GitHub Actions to automatically run tests.
+
+To view the CI results:
+
+1. Open the GitHub repository.
+2. Select the **Actions** tab.
+3. Open the latest workflow run.
+4. Check the test results.
+
+CI verification experiments, results and conclusions are documented in [KONTROLL.md](KONTROLL.md).
 
 ## Project status
 
